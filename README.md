@@ -71,3 +71,9 @@ As respostas devem separar fatos medidos de hipóteses. Desenergize para reparos
 - [Termos de uso](TERMS.md)
 
 **Observação sobre reutilização:** a disponibilidade pública dos arquivos não substitui uma licença formal de uso, modificação e redistribuição. Antes de oferecer versões derivadas publicamente, confirme a licença aplicável. Nosso objetivo é definir uma licença permissiva específica para os materiais de autoria do projeto, respeitando sempre os direitos de terceiros.
+
+## Apoie o projeto / Support the project
+
+Se este projeto ajudou você, considere uma [contribuição voluntária via Pix](https://phtomas.github.io/livro-ia-fazendo-ia-ou-quase/apoie/index.html) — qualquer valor ou R$ 50,00. O apoio é destinado ao desenvolvimento e à manutenção do RetroAI, não às obras de terceiros referenciadas. Não constitui contratação de suporte. O acesso permanece livre, nos termos das licenças aplicáveis, e os créditos e direitos existentes são preservados.
+
+If this project helped you, you can [support the author's own work voluntarily via Pix](https://phtomas.github.io/livro-ia-fazendo-ia-ou-quase/apoie/index.html). Contributions are optional and do not change any existing credits or license terms.
